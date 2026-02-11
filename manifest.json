@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub LOC Counter",
+  "version": "1.0",
+  "description": "Counts the number of lines of code in GitHub repositories.",
+  "permissions": [],
+  
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+
+  "action": {
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
